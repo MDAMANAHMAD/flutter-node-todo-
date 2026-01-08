@@ -1,0 +1,25 @@
+# Node & Backend
+node_modules/
+.env
+npm-debug.log
+yarn-error.log
+
+# Flutter & Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+.pub-cache/
+.pub/
+.packages
+
+# Android
+**/*.keystore
+**/*.jks
+
+# IDE & OS
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
